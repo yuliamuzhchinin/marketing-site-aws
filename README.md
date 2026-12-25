@@ -4,8 +4,6 @@ Source code for the [TrendNest Media](https://www.trendnestmedia.com/) marketing
 
 **Live site:** <https://www.trendnestmedia.com/>
 
-![TrendNest Media homepage](<img width="1130" height="821" alt="image" src="https://github.com/user-attachments/assets/368ac0ab-cb3c-47de-aac0-350e885693fc" />)
-
 ## Features
 
 - Next.js 15 (App Router) frontend written in TypeScript, styled with Tailwind CSS 4
